@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cool Animation</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #141e30, #243b55);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            color: white;
+            font-size: 40px;
+            animation: glow 2s infinite alternate;
+        }
+
+        .ball {
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, yellow, orange, red);
+            border-radius: 50%;
+            margin: 50px auto;
+            animation: bounce 1s infinite alternate;
+            box-shadow: 0 0 30px orange;
+        }
+
+        @keyframes bounce {
+            from {
+                transform: translateY(0);
+            }
+            to {
+                transform: translateY(-150px);
+            }
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px cyan;
+            }
+            to {
+                text-shadow: 0 0 30px hotpink;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Welcome to Animation!</h1>
+        <div class="ball"></div>
+    </div>
+</body>
+</html>
